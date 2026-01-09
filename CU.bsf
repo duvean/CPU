@@ -1,0 +1,127 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 288 240)
+	(text "CU" (rect 5 0 21 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 208 25 220)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "F[2..0]" (rect 0 0 35 14)(font "Arial" (font_size 8)))
+		(text "F[2..0]" (rect 21 27 56 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "cmd/top[3..0]" (rect 0 0 73 14)(font "Arial" (font_size 8)))
+		(text "cmd/top[3..0]" (rect 21 43 94 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "clock" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "clock" (rect 21 59 50 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 272 32)
+		(output)
+		(text "A[2..0]" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "A[2..0]" (rect 214 27 251 41)(font "Arial" (font_size 8)))
+		(line (pt 272 32)(pt 256 32)(line_width 3))
+	)
+	(port
+		(pt 272 48)
+		(output)
+		(text "Amux" (rect 0 0 33 14)(font "Arial" (font_size 8)))
+		(text "Amux" (rect 218 43 251 57)(font "Arial" (font_size 8)))
+		(line (pt 272 48)(pt 256 48)(line_width 1))
+	)
+	(port
+		(pt 272 64)
+		(output)
+		(text "B[2..0]" (rect 0 0 36 14)(font "Arial" (font_size 8)))
+		(text "B[2..0]" (rect 215 59 251 73)(font "Arial" (font_size 8)))
+		(line (pt 272 64)(pt 256 64)(line_width 3))
+	)
+	(port
+		(pt 272 80)
+		(output)
+		(text "Bmux" (rect 0 0 31 14)(font "Arial" (font_size 8)))
+		(text "Bmux" (rect 220 75 251 89)(font "Arial" (font_size 8)))
+		(line (pt 272 80)(pt 256 80)(line_width 1))
+	)
+	(port
+		(pt 272 96)
+		(output)
+		(text "C[2..0]" (rect 0 0 36 14)(font "Arial" (font_size 8)))
+		(text "C[2..0]" (rect 215 91 251 105)(font "Arial" (font_size 8)))
+		(line (pt 272 96)(pt 256 96)(line_width 3))
+	)
+	(port
+		(pt 272 112)
+		(output)
+		(text "Cmux" (rect 0 0 31 14)(font "Arial" (font_size 8)))
+		(text "Cmux" (rect 220 107 251 121)(font "Arial" (font_size 8)))
+		(line (pt 272 112)(pt 256 112)(line_width 1))
+	)
+	(port
+		(pt 272 128)
+		(output)
+		(text "ALU_MODE[2..0]" (rect 0 0 94 14)(font "Arial" (font_size 8)))
+		(text "ALU_MODE[2..0]" (rect 157 123 251 137)(font "Arial" (font_size 8)))
+		(line (pt 272 128)(pt 256 128)(line_width 3))
+	)
+	(port
+		(pt 272 144)
+		(output)
+		(text "ADDR_ALU_MODE1[1..0]" (rect 0 0 142 14)(font "Arial" (font_size 8)))
+		(text "ADDR_ALU_MODE1[1..0]" (rect 109 139 251 153)(font "Arial" (font_size 8)))
+		(line (pt 272 144)(pt 256 144)(line_width 3))
+	)
+	(port
+		(pt 272 160)
+		(output)
+		(text "MR" (rect 0 0 17 14)(font "Arial" (font_size 8)))
+		(text "MR" (rect 234 155 251 169)(font "Arial" (font_size 8)))
+		(line (pt 272 160)(pt 256 160)(line_width 1))
+	)
+	(port
+		(pt 272 176)
+		(output)
+		(text "MW" (rect 0 0 21 14)(font "Arial" (font_size 8)))
+		(text "MW" (rect 230 171 251 185)(font "Arial" (font_size 8)))
+		(line (pt 272 176)(pt 256 176)(line_width 1))
+	)
+	(port
+		(pt 272 192)
+		(output)
+		(text "FW" (rect 0 0 18 14)(font "Arial" (font_size 8)))
+		(text "FW" (rect 233 187 251 201)(font "Arial" (font_size 8)))
+		(line (pt 272 192)(pt 256 192)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 256 208)(line_width 1))
+	)
+)

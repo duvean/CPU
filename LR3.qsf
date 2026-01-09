@@ -1,0 +1,61 @@
+set_global_assignment -name TOP_LEVEL_ENTITY ALU
+
+set_global_assignment -name DEVICE AUTO
+set_global_assignment -name FAMILY "Stratix II"
+set_global_assignment -name LAST_QUARTUS_VERSION "9.1 SP2"
+set_global_assignment -name BDF_FILE ALU.bdf
+set_global_assignment -name VHDL_FILE ALU_ADDR.vhd
+set_global_assignment -name VHDL_FILE DC.vhd
+set_global_assignment -name BDF_FILE DC_2in4.bdf
+set_global_assignment -name VHDL_FILE DC_W.vhd
+set_global_assignment -name VHDL_FILE DISTANCE.vhd
+set_global_assignment -name BDF_FILE DMUX_1to8_1bit.bdf
+set_global_assignment -name BDF_FILE DMUX_1to8_8bit.bdf
+set_global_assignment -name VHDL_FILE INC.vhd
+set_global_assignment -name VHDL_FILE IS_ZERO.vhd
+set_global_assignment -name VHDL_FILE MUX_COUT.vhd
+set_global_assignment -name VHDL_FILE MUX_OP.vhd
+set_global_assignment -name VHDL_FILE MUX_R.vhd
+set_global_assignment -name VHDL_FILE MUX8.vhd
+set_global_assignment -name BDF_FILE OU.bdf
+set_global_assignment -name VHDL_FILE PC.vhd
+set_global_assignment -name VHDL_FILE RAM.vhd
+set_global_assignment -name VHDL_FILE RG.vhd
+set_global_assignment -name BDF_FILE RG_BLOCK.bdf
+set_global_assignment -name VHDL_FILE RG_MUX.vhd
+set_global_assignment -name VHDL_FILE SHL.vhd
+set_global_assignment -name BDF_FILE SUM.bdf
+set_global_assignment -name VHDL_FILE SUM.vhd
+set_global_assignment -name QIP_FILE MUX_ALU.qip
+set_global_assignment -name QIP_FILE OR_ADDR_TYPE.qip
+set_global_assignment -name QIP_FILE CONST.qip
+set_global_assignment -name QIP_FILE ../CONST_0001.qip
+set_global_assignment -name QIP_FILE CONST_0010.qip
+set_global_assignment -name QIP_FILE ADDR_TRI.qip
+set_global_assignment -name BDF_FILE DECODE_CMD.bdf
+set_global_assignment -name QIP_FILE MUX_KC.qip
+set_global_assignment -name QIP_FILE KC_0.qip
+set_global_assignment -name BDF_FILE KC.bdf
+set_global_assignment -name BDF_FILE addr_select.bdf
+set_global_assignment -name QIP_FILE MUX_ALU_ADDR.qip
+set_global_assignment -name BDF_FILE ALU_ADDR.bdf
+set_global_assignment -name QIP_FILE INDEX_ADDR_SUM.qip
+set_global_assignment -name QIP_FILE FLAGS_RG.qip
+set_global_assignment -name BDF_FILE DECODE_OP.bdf
+set_global_assignment -name BDF_FILE DECODE_CONDITION.bdf
+set_global_assignment -name QIP_FILE MPC_INC.qip
+set_global_assignment -name BDF_FILE CONDITION_BLOCK.bdf
+set_global_assignment -name BDF_FILE CU.bdf
+set_global_assignment -name BDF_FILE ROM_MIR.bdf
+set_global_assignment -name QIP_FILE MUX_DC_OP.qip
+set_global_assignment -name QIP_FILE MUX_ADDR_TYPE.qip
+set_global_assignment -name QIP_FILE MUX_2BF.qip
+set_global_assignment -name BDF_FILE RAM.bdf
+set_global_assignment -name BDF_FILE Processor.bdf
+set_global_assignment -name QIP_FILE RG_AMUX.qip
+set_global_assignment -name QIP_FILE SHRA.qip
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name LL_ROOT_REGION ON -section_id "Root Region"
+set_global_assignment -name LL_MEMBER_STATE LOCKED -section_id "Root Region"
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

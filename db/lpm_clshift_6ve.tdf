@@ -1,0 +1,66 @@
+--lpm_clshift CBX_DECLARE_ALL_CONNECTED_PORTS="OFF" LPM_PIPELINE=1 LPM_SHIFTTYPE="LOGICAL" LPM_WIDTH=8 LPM_WIDTHDIST=1 clken clock data distance overflow result
+--VERSION_BEGIN 9.1SP2 cbx_lpm_clshift 2010:03:24:20:43:43:SJ cbx_mgl 2010:03:24:21:01:05:SJ  VERSION_END
+
+
+-- Copyright (C) 1991-2010 Altera Corporation
+--  Your use of Altera Corporation's design tools, logic functions 
+--  and other software and tools, and its AMPP partner logic 
+--  functions, and any output files from any of the foregoing 
+--  (including device programming or simulation files), and any 
+--  associated documentation or information are expressly subject 
+--  to the terms and conditions of the Altera Program License 
+--  Subscription Agreement, Altera MegaCore Function License 
+--  Agreement, or other applicable license agreement, including, 
+--  without limitation, that your use is for the sole purpose of 
+--  programming logic devices manufactured by Altera and sold by 
+--  Altera or its authorized distributors.  Please refer to the 
+--  applicable agreement for further details.
+
+
+
+--synthesis_resources = lut 10 
+SUBDESIGN lpm_clshift_6ve
+( 
+	clken	:	input;
+	clock	:	input;
+	data[7..0]	:	input;
+	distance[0..0]	:	input;
+	overflow	:	output;
+	result[7..0]	:	output;
+) 
+VARIABLE 
+	direction_reg[0..0] : dffe;
+	overflow_reg0 : dffe;
+	pipe_wl1c[7..0] : dffe;
+	aclr	: NODE;
+	direction	: NODE;
+	direction_w[1..0]	: WIRE;
+	ov_w[1..0]	: WIRE;
+	pad_w[0..0]	: WIRE;
+	sbit_w[15..0]	: WIRE;
+	sel_w[0..0]	: WIRE;
+
+BEGIN 
+	direction_reg[].clk = clock;
+	direction_reg[].clrn = (! aclr);
+	direction_reg[].d = ( direction_w[0..0]);
+	direction_reg[].ena = clken;
+	overflow_reg0.clk = clock;
+	overflow_reg0.clrn = (! aclr);
+	overflow_reg0.d = ((sel_w[0..0] & sbit_w[7..7]) # ov_w[0..0]);
+	overflow_reg0.ena = clken;
+	pipe_wl1c[].clk = clock;
+	pipe_wl1c[].clrn = (! aclr);
+	pipe_wl1c[].d = ((((sel_w[0..0] & (! direction_w[0..0])) & ( sbit_w[6..0], pad_w[0..0])) # ((sel_w[0..0] & direction_w[0..0]) & ( pad_w[0..0], sbit_w[7..1]))) # ((! sel_w[0..0]) & sbit_w[7..0]));
+	pipe_wl1c[].ena = clken;
+	aclr = GND;
+	direction = GND;
+	direction_w[] = ( direction_reg[0..0].q, direction);
+	ov_w[] = ( overflow_reg0.q, B"0");
+	overflow = (ov_w[1..1] & (! direction_w[1..1]));
+	pad_w[] = B"0";
+	result[7..0] = sbit_w[15..8];
+	sbit_w[] = ( pipe_wl1c[].q, data[]);
+	sel_w[] = ( distance[0..0]);
+END;
+--VALID FILE

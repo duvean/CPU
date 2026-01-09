@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="LR3">
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|MUX_COUT:inst|LPM_MUX:lpm_mux_component" CBX_FILE_NAME="mux_84e.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|SHRA:inst4|lpm_clshift:lpm_clshift_component" CBX_FILE_NAME="lpm_clshift_hpd.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|INC:inst14|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_t7i.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|IS_ZERO:inst24|lpm_compare:lpm_compare_component" CBX_FILE_NAME="cmpr_qni.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|MUX_OP:inst1|LPM_MUX:lpm_mux_component" CBX_FILE_NAME="mux_f4e.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|SHL:inst26|lpm_clshift:lpm_clshift_component" CBX_FILE_NAME="lpm_clshift_2fd.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|ALU|SUM:inst13|lpm_add_sub:lpm_add_sub_component" CBX_FILE_NAME="add_sub_94i.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
